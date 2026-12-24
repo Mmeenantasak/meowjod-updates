@@ -1,6 +1,6 @@
 {
-  "version": "1.50",
+  "version": "1.51",
   "releasedAt": "2026-12-24",
-  "notes": "เปลี่ยนป๊อปอัปยืนยันทั้งหมดเป็นหน้าต่างสไตล์ MeowJod (ไม่มีหัวข้อ 127.0.0.1:8090 says) และรองรับการอัปเดตไอคอนหน้า Desktop อัตโนมัติ",
-  "zipUrl": "https://raw.githubusercontent.com/Mmeenantasak/meowjod-updates/main/MeowJod_Update_v1.50.zip"
+  "notes": "ไอคอนหน้าแมวผิวสากใหม่, จำไฟล์เสียงข้ามการปิด-เปิดแอป, แก้ไขข้อความในช่องรายงานได้โดยตรง, ปุ่มพักชั่วคราว/ทำต่อ, แถบโหลดรวมศูนย์ 0-100%, ป๊อปอัปยืนยันดีไซน์ใหม่, ปิดหน้าต่างแปลภาษา และแก้เสียงเหลื่อมตอนต้นไฟล์",
+  "zipUrl": "https://raw.githubusercontent.com/Mmeenantasak/meowjod-updates/main/MeowJod_Update_v1.51.zip"
 }
