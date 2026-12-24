@@ -1,6 +1,6 @@
 {
-  "version": "1.49",
+  "version": "1.50",
   "releasedAt": "2026-12-24",
-  "notes": "ปรับเมนูตั้งค่าให้เรียบโล่ง (ซ่อนกฎจัดรูปแบบและลิงก์ขั้นสูง) และเอาเคอร์เซอร์ห้ามกดบนปุ่มที่ปิดใช้งานออก",
-  "zipUrl": "https://raw.githubusercontent.com/Mmeenantasak/meowjod-updates/main/MeowJod_Update_v1.49.zip"
+  "notes": "เปลี่ยนป๊อปอัปยืนยันทั้งหมดเป็นหน้าต่างสไตล์ MeowJod (ไม่มีหัวข้อ 127.0.0.1:8090 says) และรองรับการอัปเดตไอคอนหน้า Desktop อัตโนมัติ",
+  "zipUrl": "https://raw.githubusercontent.com/Mmeenantasak/meowjod-updates/main/MeowJod_Update_v1.50.zip"
 }
