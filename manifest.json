@@ -1,6 +1,6 @@
 {
-  "version": "1.51",
+  "version": "1.52",
   "releasedAt": "2026-12-24",
-  "notes": "ไอคอนหน้าแมวผิวสากใหม่, จำไฟล์เสียงข้ามการปิด-เปิดแอป, แก้ไขข้อความในช่องรายงานได้โดยตรง, ปุ่มพักชั่วคราว/ทำต่อ, แถบโหลดรวมศูนย์ 0-100%, ป๊อปอัปยืนยันดีไซน์ใหม่, ปิดหน้าต่างแปลภาษา และแก้เสียงเหลื่อมตอนต้นไฟล์",
-  "zipUrl": "https://raw.githubusercontent.com/Mmeenantasak/meowjod-updates/main/MeowJod_Update_v1.51.zip"
+  "notes": "เพิ่มระบบปักหมุดคิวผู้พูดอัตโนมัติ (แก้เสียงเหลื่อมต้นไฟล์และผู้พูดเลื่อน) + รองรับสลับโมเดลแต่งข้อความระหว่าง Gemma 4 E4B กับ Nemotron SEA-LION v5 E4B ในหน้าตั้งค่า",
+  "zipUrl": "https://raw.githubusercontent.com/Mmeenantasak/meowjod-updates/main/MeowJod_Update_v1.52.zip"
 }
