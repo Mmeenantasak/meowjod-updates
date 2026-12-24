@@ -1,6 +1,6 @@
 {
-  "version": "1.48",
+  "version": "1.49",
   "releasedAt": "2026-12-24",
-  "notes": "เชื่อมต่อระบบอัปเดตออนไลน์ผ่าน GitHub อย่างเป็นทางการ (Mmeenantasak/meowjod-updates) พร้อมตรวจสอบอัปเดตอัตโนมัติ",
-  "zipUrl": "https://raw.githubusercontent.com/Mmeenantasak/meowjod-updates/main/MeowJod_Update_v1.48.zip"
+  "notes": "ปรับเมนูตั้งค่าให้เรียบโล่ง (ซ่อนกฎจัดรูปแบบและลิงก์ขั้นสูง) และเอาเคอร์เซอร์ห้ามกดบนปุ่มที่ปิดใช้งานออก",
+  "zipUrl": "https://raw.githubusercontent.com/Mmeenantasak/meowjod-updates/main/MeowJod_Update_v1.49.zip"
 }
